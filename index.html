@@ -1,0 +1,1468 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界柔术女gyfmotic_柔术女gyfmotic官方视频_柔术运动品牌内容平台</title>
+<meta name="description" content="世界柔术女gyfmotic官方网站，专注柔术运动原创高清视频内容，汇聚全球柔术女性创作者，打造专业柔术内容生态与社区平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e1b2c'/%3E%3Cpath d='M20 44c0-12 6-20 12-20s12 8 12 20' stroke='%23f5c542' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='20' r='6' fill='%23f5c542'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0e1b2c;
+  --ink-2:#16263c;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --line:#dde3ec;
+  --muted:#5c6b7f;
+  --brand:#f5c542;
+  --brand-2:#2f6df6;
+  --brand-soft:#eaf0ff;
+  --radius:16px;
+  --maxw:1180px;
+  --head-h:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.mini{font-size:13px;color:var(--muted)}
+
+/* ===== 吸顶公告 + 页头 ===== */
+.sticky-shell{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.announce{
+  background:linear-gradient(90deg,#0e1b2c 0%,#16263c 55%,#1d3350 100%);
+  color:#eef3fb;
+  font-size:13.5px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:14px;
+  min-height:40px;padding-top:6px;padding-bottom:6px;
+}
+.announce .tag{
+  flex:none;background:var(--brand);color:#10203a;font-weight:700;
+  padding:1px 9px;border-radius:6px;font-size:12px;letter-spacing:.5px;
+}
+.announce p{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.announce a{color:var(--brand);font-weight:600;flex:none;font-size:13px;border-bottom:1px solid transparent}
+.announce a:hover{border-bottom-color:var(--brand)}
+
+.site-head{background:rgba(255,255,255,.96)}
+.head-row{
+  display:flex;align-items:center;gap:20px;
+  min-height:76px;
+}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{
+  width:42px;height:42px;border-radius:12px;flex:none;
+  background:linear-gradient(145deg,#16263c,#0e1b2c);
+  display:grid;place-items:center;
+}
+.logo-mark svg{width:26px;height:26px}
+.logo-txt b{display:block;font-size:17px;letter-spacing:.3px;line-height:1.25}
+.logo-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:2px;line-height:1.3}
+.nav{display:flex;align-items:center;gap:2px;margin-left:6px;flex:1}
+.nav a{
+  padding:8px 12px;border-radius:9px;font-size:14.5px;color:#35465c;
+  font-weight:500;white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-2)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:186px;padding:9px 34px 9px 13px;border:1px solid var(--line);
+  border-radius:10px;font-size:13.5px;background:#f8fafd;color:var(--ink);
+  outline:none;transition:.18s;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;width:206px;box-shadow:0 0 0 3px rgba(47,109,246,.12)}
+.search-box button{
+  position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  border:0;background:transparent;width:28px;height:28px;border-radius:8px;
+  display:grid;place-items:center;color:var(--muted);
+}
+.search-box button:hover{background:var(--brand-soft);color:var(--brand-2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:9px 17px;border-radius:10px;border:1px solid transparent;
+  font-size:14px;font-weight:600;transition:.18s;line-height:1.4;
+}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#20374f;transform:translateY(-1px)}
+.btn-brand{background:var(--brand);color:#182b45}
+.btn-brand:hover{background:#ffd45e;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:#fafcff}
+.btn-sm{padding:6px 12px;font-size:13px;border-radius:8px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  width:42px;height:42px;border-radius:11px;place-items:center;
+}
+
+/* 搜索反馈 */
+.search-feedback{
+  position:absolute;top:calc(100% + 8px);right:0;width:266px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 16px 40px rgba(14,27,44,.16);padding:10px;display:none;z-index:70;
+}
+.search-feedback.open{display:block}
+.search-feedback strong{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:6px}
+.search-feedback a{display:block;padding:7px 9px;border-radius:8px;font-size:13.5px}
+.search-feedback a:hover{background:var(--brand-soft);color:var(--brand-2)}
+.search-feedback .empty{font-size:13px;color:var(--muted);padding:6px 9px}
+
+/* ===== 通用区块 ===== */
+section{scroll-margin-top:var(--head-h)}
+.sec{padding:58px 0}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px}
+.sec-head h2{
+  margin:0;font-size:clamp(23px,2.6vw,31px);letter-spacing:.4px;line-height:1.32;
+}
+.sec-head h2 em{font-style:normal;color:var(--brand-2)}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+  letter-spacing:1.6px;color:var(--brand-2);text-transform:uppercase;margin-bottom:9px;
+}
+.kicker::before{content:"";width:22px;height:2px;background:var(--brand)}
+.sec-head p{margin:0;max-width:460px;color:var(--muted);font-size:14px}
+
+/* ===== 首屏 ===== */
+.hero{padding:46px 0 20px}
+.hero-grid{
+  display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;
+}
+.hero-copy h1{
+  font-size:clamp(30px,4.5vw,50px);line-height:1.18;margin:0 0 18px;
+  letter-spacing:.5px;font-weight:800;
+}
+.hero-copy h1 .hl{
+  background:linear-gradient(transparent 62%,rgba(245,197,66,.62) 62%);
+  padding:0 2px;
+}
+.hero-lead{font-size:16.5px;color:#3a4b60;margin:0 0 14px;max-width:560px}
+.hero-intro{
+  font-size:14.5px;color:var(--muted);margin:0 0 22px;max-width:570px;
+  border-left:3px solid var(--brand);padding-left:14px;
+}
+.hero-stat{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 26px;
+}
+.stat-box{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px;
+}
+.stat-box b{display:block;font-size:24px;line-height:1.2;letter-spacing:-.3px}
+.stat-box b span{font-size:13px;font-weight:600;color:var(--muted);margin-left:2px}
+.stat-box small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:11px}
+.hero-visual{position:relative}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid #cfd8e4;
+  box-shadow:0 26px 56px rgba(14,27,44,.18);background:#0e1b2c;
+}
+.hero-figure svg{width:100%;height:auto;display:block}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:10px 14px;box-shadow:0 14px 32px rgba(14,27,44,.14);
+  font-size:12.5px;display:flex;align-items:center;gap:9px;
+}
+.hero-badge .dot{
+  width:9px;height:9px;border-radius:50%;background:#22b573;flex:none;
+  box-shadow:0 0 0 4px rgba(34,181,115,.16);
+}
+
+/* ===== 焦点内容 ===== */
+.focus-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:26px}
+.focus-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.focus-main .thumb{position:relative;background:#0e1b2c}
+.focus-main .thumb svg{width:100%;height:auto;aspect-ratio:16/9}
+.focus-main .body{padding:20px 22px 22px}
+.focus-main h3{margin:0 0 9px;font-size:21px;line-height:1.4}
+.focus-main p{margin:0 0 14px;font-size:14px;color:#42536a}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px}
+.tag{
+  font-size:11.5px;padding:2px 9px;border-radius:99px;background:var(--brand-soft);
+  color:#2a55b8;font-weight:600;line-height:1.7;
+}
+.meta-line{
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:12.5px;color:var(--muted);
+}
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.mini-card{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 17px;
+  display:flex;gap:13px;transition:.2s;flex:1;
+}
+.mini-card:hover{border-color:#b9c8dd;transform:translateY(-2px);box-shadow:0 12px 26px rgba(14,27,44,.08)}
+.mini-card .idx{
+  flex:none;width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:14px;
+}
+.mini-card h3{margin:0 0 5px;font-size:15.5px;line-height:1.45}
+.mini-card p{margin:0;font-size:13px;color:var(--muted)}
+
+/* ===== 视频列表 ===== */
+.sec-dark{background:var(--ink);color:#e8eef7}
+.sec-dark .sec-head h2{color:#fff}
+.sec-dark .kicker{color:var(--brand)}
+.sec-dark .sec-head p{color:#93a4ba}
+.video-list{display:flex;flex-direction:column;gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.v-item{
+  display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:18px;align-items:start;
+  padding:20px 4px;border-bottom:1px solid rgba(255,255,255,.12);transition:.18s;
+}
+.v-item:hover{background:rgba(255,255,255,.04)}
+.v-num{
+  font-size:19px;font-weight:800;color:rgba(255,255,255,.34);
+  line-height:1.5;font-variant-numeric:tabular-nums;
+}
+.v-main h3{margin:0 0 6px;font-size:16.5px;line-height:1.5;color:#fff}
+.v-main p{margin:0 0 9px;font-size:13.5px;color:#9fb0c6;line-height:1.65}
+.v-main .tag{background:rgba(245,197,66,.14);color:var(--brand)}
+.v-actions{display:flex;align-items:center;gap:8px;padding-top:2px;flex:none}
+.act-btn{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#c8d6e8;
+  border-radius:8px;padding:5px 10px;font-size:12.5px;display:inline-flex;align-items:center;gap:5px;
+  transition:.16s;white-space:nowrap;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#182b45;font-weight:700}
+.v-stat{font-size:12px;color:#7e90a8;display:flex;gap:12px;flex-wrap:wrap}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 22px 18px;display:flex;flex-direction:column;transition:.2s;
+}
+.topic-card:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(14,27,44,.1);border-color:#bccbe0}
+.topic-card .status{
+  align-self:flex-start;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;
+  background:#e9f7ef;color:#1d8a55;margin-bottom:12px;letter-spacing:.3px;
+}
+.topic-card .status.updating{background:#fff5df;color:#a8700d}
+.topic-card h3{margin:0 0 8px;font-size:17.5px;line-height:1.45}
+.topic-card > p{margin:0 0 14px;font-size:13.5px;color:var(--muted)}
+.topic-card ul{margin:0;padding:0;list-style:none;border-top:1px dashed var(--line);padding-top:12px}
+.topic-card li{
+  font-size:13.5px;padding:6px 0 6px 16px;position:relative;color:#3d4d63;
+  border-bottom:1px solid #f1f4f9;
+}
+.topic-card li:last-child{border-bottom:0}
+.topic-card li::before{
+  content:"";position:absolute;left:0;top:15px;width:5px;height:5px;border-radius:50%;background:var(--brand);
+}
+
+/* ===== 作者矩阵 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:flex;gap:16px;transition:.2s;
+}
+.author-card:hover{border-color:#b9c8dd;box-shadow:0 14px 30px rgba(14,27,44,.08)}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;font-size:21px;color:#fff;letter-spacing:0;
+  background:linear-gradient(150deg,#2f6df6,#0e1b2c);
+}
+.avatar.a2{background:linear-gradient(150deg,#e2703a,#8c3b12)}
+.avatar.a3{background:linear-gradient(150deg,#1d9a6c,#0b4630)}
+.avatar.a4{background:linear-gradient(150deg,#7c4dff,#31187a)}
+.avatar.a5{background:linear-gradient(150deg,#d6487a,#6c1636)}
+.author-body{min-width:0;flex:1}
+.author-body h3{margin:0 0 3px;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-body h3 .role{font-size:11px;font-weight:600;background:var(--brand-soft);color:#2a55b8;padding:1px 8px;border-radius:99px}
+.author-body .spec{font-size:12.5px;color:var(--brand-2);font-weight:600;margin-bottom:6px}
+.author-body p{margin:0 0 9px;font-size:13.5px;color:#4b5c72}
+.author-nums{display:flex;gap:16px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.author-nums b{color:var(--ink);font-size:13.5px}
+
+/* ===== 关键词解析 ===== */
+.explain{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px 38px;
+}
+.explain h2{margin:0 0 10px;font-size:clamp(22px,2.4vw,28px);line-height:1.35}
+.explain h3{margin:26px 0 9px;font-size:17px;letter-spacing:.2px}
+.explain h3::before{content:"§";color:var(--brand);margin-right:9px;font-weight:400}
+.explain p{margin:0 0 13px;font-size:14.5px;color:#3c4d63;line-height:1.85}
+.explain .pull{
+  border-left:3px solid var(--brand-2);background:#f7faff;border-radius:0 10px 10px 0;
+  padding:13px 17px;font-size:14px;color:#2f4258;margin:16px 0;
+}
+
+/* ===== 评论区 ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px 19px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.cmt-head{display:flex;align-items:center;gap:10px}
+.cmt-ava{
+  width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:13px;font-weight:700;color:#fff;background:#2f6df6;
+}
+.cmt-ava.c2{background:#c9672c}
+.cmt-ava.c3{background:#1d9a6c}
+.cmt-ava.c4{background:#7c4dff}
+.cmt-ava.c5{background:#d6487a}
+.cmt-ava.c6{background:#3b7f8f}
+.cmt-head b{font-size:13.5px;font-weight:700}
+.cmt-head span{font-size:12px;color:var(--muted);margin-left:auto}
+.cmt p{margin:0;font-size:14px;color:#3a4b60;line-height:1.78}
+.cmt .score{font-size:12.5px;color:#b8860b;letter-spacing:1px}
+
+/* ===== 数据榜单 ===== */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 12px}
+.rank-card h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px}
+.rank-card h3 .badge{font-size:10.5px;background:var(--brand);color:#182b45;border-radius:6px;padding:1px 7px;font-weight:700}
+.rank-card ol{margin:10px 0 0;padding:0;list-style:none;counter-reset:rk}
+.rank-card li{
+  counter-increment:rk;display:flex;align-items:center;gap:11px;padding:8px 0;
+  border-bottom:1px solid #f1f4f9;font-size:13.5px;
+}
+.rank-card li:last-child{border-bottom:0}
+.rank-card li::before{
+  content:counter(rk);flex:none;width:22px;height:22px;border-radius:6px;
+  background:#eef2f9;color:#5c6b7f;font-weight:700;font-size:12px;display:grid;place-items:center;
+}
+.rank-card li:nth-child(1)::before{background:var(--ink);color:var(--brand)}
+.rank-card li:nth-child(2)::before{background:#4d6684;color:#fff}
+.rank-card li:nth-child(3)::before{background:#92a6c0;color:#fff}
+.rank-card li .rk-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-card li .rk-val{font-size:12px;color:var(--muted);flex:none}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:11px;max-width:880px;margin:0 auto}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;
+  transition:.18s;
+}
+details.faq[open]{border-color:#bccbe0;box-shadow:0 10px 24px rgba(14,27,44,.07)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:15px 0;font-weight:600;font-size:14.5px;
+  display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";margin-left:auto;font-size:19px;color:var(--brand-2);font-weight:400;transition:.2s;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:0 0 16px;font-size:14px;color:#42536a;line-height:1.8;padding-top:0}
+
+/* ===== 企业动态 + 合作 ===== */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;
+  padding:15px 0;border-bottom:1px solid var(--line);
+}
+.news-item:first-child{padding-top:0}
+.news-date{font-size:12.5px;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.news-item h3{margin:0 0 4px;font-size:15px;line-height:1.55}
+.news-item p{margin:0;font-size:13px;color:var(--muted)}
+.partner-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.partner-box h3{margin:0 0 4px;font-size:16px}
+.partner-box > p{margin:0 0 15px;font-size:13px;color:var(--muted)}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner{
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;
+  display:flex;align-items:center;gap:9px;background:#fafcff;font-weight:600;
+}
+.partner i{
+  width:22px;height:22px;border-radius:6px;background:var(--ink);color:var(--brand);
+  display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;flex:none;
+}
+
+/* ===== 投稿 ===== */
+.submit-band{
+  background:linear-gradient(120deg,#0e1b2c,#1d3350 60%,#274269);
+  border-radius:20px;padding:36px 38px;color:#eaf1fa;
+  display:grid;grid-template-columns:1.4fr auto;gap:26px;align-items:center;
+}
+.submit-band h2{margin:0 0 8px;font-size:clamp(21px,2.4vw,27px);color:#fff}
+.submit-band p{margin:0;font-size:14px;color:#a9bbd2;max-width:620px}
+.submit-band .btns{display:flex;gap:11px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer{background:#0b1626;color:#93a4ba;padding:52px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand b{color:#fff;font-size:17px;display:block;margin-bottom:8px}
+.foot-brand p{margin:0 0 12px;font-size:13px;line-height:1.8;color:#8b9cb2;max-width:320px}
+.foot-col h4{margin:0 0 12px;font-size:13.5px;color:#fff;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13px;padding:4px 0;color:#8b9cb2;transition:.15s}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;
+  padding-top:22px;font-size:12.5px;color:#6f8199;
+}
+.foot-bottom a{color:#8b9cb2}
+.foot-bottom a:hover{color:var(--brand)}
+
+/* ===== Toast / 弹窗 / 回顶 ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0e1b2c;color:#fff;padding:11px 20px;border-radius:10px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.26s;z-index:200;box-shadow:0 14px 32px rgba(0,0,0,.28);
+  max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,34,.56);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:22px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 6px;font-size:19px}
+.modal .msub{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.modal label{display:block;font-size:12.5px;font-weight:600;margin:12px 0 5px;color:#3c4d63}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 12px;
+  font-size:13.5px;font-family:inherit;color:var(--ink);outline:none;background:#fafcff;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand-2);background:#fff}
+.modal textarea{resize:vertical;min-height:84px}
+.modal .mfoot{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.modal-x{
+  position:absolute;right:14px;top:14px;width:30px;height:30px;border:0;border-radius:8px;
+  background:#f1f4f9;color:var(--muted);font-size:17px;display:grid;place-items:center;
+}
+.modal-x:hover{background:#e4eaf3;color:var(--ink)}
+.author-modal .am-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.author-modal p{font-size:13.5px;color:#42536a;line-height:1.8;margin:0 0 10px}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:13px;
+  background:var(--ink);color:#fff;border:0;display:grid;place-items:center;z-index:120;
+  opacity:0;pointer-events:none;transition:.24s;box-shadow:0 12px 26px rgba(14,27,44,.3);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2);transform:translateY(-2px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rank-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .nav.open{
+    display:flex;flex-direction:column;align-items:stretch;gap:2px;
+    position:absolute;left:0;right:0;top:100%;background:#fff;padding:12px 22px 18px;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 32px rgba(14,27,44,.12);margin:0;
+  }
+  .nav.open a{padding:11px 10px;border-radius:9px}
+  .site-head{position:relative}
+  .head-row{gap:12px}
+  .nav-toggle{display:grid}
+  .search-box input{width:150px}
+  .search-box input:focus{width:170px}
+}
+@media (max-width:720px){
+  .sec{padding:42px 0}
+  .hero{padding:30px 0 8px}
+  .announce .wrap{min-height:0;padding-top:9px;padding-bottom:9px;flex-wrap:wrap;gap:6px 10px}
+  .announce p{white-space:normal;flex-basis:100%;order:3;font-size:12.5px}
+  .head-row{flex-wrap:wrap;padding-top:10px;padding-bottom:10px;min-height:0}
+  .head-tools{margin-left:auto}
+  .search-box{display:none}
+  .hero-stat{grid-template-columns:1fr 1fr}
+  .hero-stat .stat-box:last-child{grid-column:1/-1}
+  .v-item{grid-template-columns:34px minmax(0,1fr);gap:10px}
+  .v-actions{grid-column:2;padding-top:0;flex-wrap:wrap}
+  .topic-grid,.author-grid,.comment-grid,.partner-grid{grid-template-columns:1fr}
+  .rank-grid{grid-template-columns:1fr}
+  .explain{padding:24px 20px}
+  .submit-band{grid-template-columns:1fr;padding:26px 22px;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .hero-badge{left:10px;bottom:12px}
+  .news-item{grid-template-columns:1fr;gap:4px}
+  .head-tools .btn-brand{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p>新增《女子柔术地面控制 12 式》高清正版课程 · 2027 世界柔术女gyfmotic 城市挑战赛报名开启 · 创作者激励计划第 4 期上线</p>
+      <a href="#news">查看更新</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="logo" href="#top" aria-label="世界柔术女gyfmotic 官方网站首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><path d="M18 46c0-13 7-22 14-22s14 9 14 22" stroke="#f5c542" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="18" r="7" fill="#f5c542"/></svg>
+        </span>
+        <span class="logo-txt">
+          <b>世界柔术女gyfmotic</b>
+          <span>GYFMOTIC · 官方视频平台</span>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#explain">柔术解析</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索柔术课程 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="搜索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          </button>
+          <div class="search-feedback" id="searchFeedback"></div>
+        </div>
+        <button class="btn btn-brand btn-sm" data-open="submit">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏：6:4 大幅图文 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">GYFMOTIC OFFICIAL · 柔术运动内容品牌</div>
+        <h1 id="heroTitle">世界柔术女gyfmotic<span class="hl">官方网站</span>，记录女性柔术的每一次真实发力</h1>
+        <p class="hero-lead">专注女性柔术运动的原创高清视频品牌，用专业影像拆解技术、记录训练、陪伴成长，让每一位柔术女性被看见。</p>
+        <p class="hero-intro">世界柔术女gyfmotic 是一家深耕柔术垂直领域的内容企业，官方网站集课程、赛事、创作者社区与器材测评于一体，持续运营正版高清内容，以用户至上与匠心品质构建值得信赖的柔术内容生态。</p>
+        <div class="hero-stat">
+          <div class="stat-box"><b data-count="1260">0</b><small>原创高清视频作品</small></div>
+          <div class="stat-box"><b><span data-count="38">0</span><span>万</span></b><small>社区创作者与用户</small></div>
+          <div class="stat-box"><b data-count="96.4" data-suffix="%">0</b><small>用户口碑好评率</small></div>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#videos">进入视频库</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+          <button class="btn btn-ghost" data-open="submit">创作者报名</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-figure">
+          <svg viewBox="0 0 640 560" role="img" aria-label="柔术女运动员在道馆垫上进行地面控制训练的主视觉插画">
+            <defs>
+              <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0e1b2c"/><stop offset="0.55" stop-color="#183252"/><stop offset="1" stop-color="#25466e"/>
+              </linearGradient>
+              <linearGradient id="mat" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2f6df6" stop-opacity="0.35"/><stop offset="1" stop-color="#0e1b2c" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="belt" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#f5c542"/><stop offset="1" stop-color="#e39a12"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="560" fill="url(#hbg)"/>
+            <ellipse cx="320" cy="470" rx="290" ry="96" fill="url(#mat)"/>
+            <g opacity="0.5" stroke="#f5c542" stroke-width="2" fill="none">
+              <circle cx="320" cy="238" r="150" stroke-dasharray="4 12"/>
+              <path d="M96 400c46-38 104-58 164-58" stroke-opacity="0.5"/>
+            </g>
+            <g fill="none" stroke="#eaf1fa" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M232 402c8-46 28-78 62-96"/>
+              <path d="M408 386c-6-44-24-74-54-92"/>
+              <path d="M252 226c-14-22-16-46-6-64"/>
+              <path d="M410 218c14-20 18-42 10-60"/>
+            </g>
+            <g>
+              <ellipse cx="320" cy="196" rx="56" ry="46" fill="#f3d3bc"/>
+              <path d="M264 190c0-44 26-70 56-70s56 26 56 70c0 12-4 22-10 28-8-26-24-38-46-38s-38 12-46 38c-6-6-10-16-10-28z" fill="#20344f"/>
+              <path d="M292 214c8 8 48 8 56 0" stroke="#b08068" stroke-width="4" fill="none" stroke-linecap="round"/>
+            </g>
+            <path d="M266 250c-14 30-18 66-10 96 20 16 108 16 128 0 8-30 4-66-10-96-18-14-90-14-108 0z" fill="#eaf1fa"/>
+            <path d="M266 316c22 10 86 10 108 0" stroke="#2f6df6" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M300 340h40v14h-40z" fill="url(#belt)" rx="4"/>
+            <path d="M320 354l-14 34 14-8 14 8z" fill="url(#belt)"/>
+            <g fill="#f3d3bc">
+              <circle cx="226" cy="410" r="16"/>
+              <circle cx="414" cy="392" r="16"/>
+              <circle cx="200" cy="430" r="14"/>
+              <circle cx="440" cy="410" r="14"/>
+            </g>
+            <g opacity="0.9">
+              <rect x="60" y="88" width="152" height="42" rx="10" fill="#f5c542"/>
+              <text x="78" y="115" font-family="sans-serif" font-size="17" font-weight="800" fill="#182b45">REAL · 真实训练</text>
+            </g>
+            <g stroke="#f5c542" stroke-width="2.6" fill="none" opacity="0.85">
+              <circle cx="524" cy="118" r="34"/>
+              <path d="M506 118l13 13 24-26"/>
+            </g>
+            <text x="524" y="176" font-family="sans-serif" font-size="13" fill="#9fb0c6" text-anchor="middle">正版高清</text>
+          </svg>
+        </div>
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span> 每周三 / 周六 更新 · 官方持续运营</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M2 焦点内容：一幅重点 + 文字列表 -->
+  <section class="sec sec-alt" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">焦点推荐</div>
+          <h2 id="focusTitle">本周世界柔术女gyfmotic 重点内容</h2>
+        </div>
+        <p>由编辑部与教练团联合筛选，每一条都来自真实训练现场，值得完整看完。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="thumb">
+            <svg viewBox="0 0 800 450" role="img" aria-label="柔术女选手在蓝色道垫上完成三角绞锁技动作的封面图">
+              <defs>
+                <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#123055"/><stop offset="1" stop-color="#2f6df6"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="450" fill="url(#f1)"/>
+              <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" fill="none">
+                <path d="M0 360h800M0 300h800M0 240h800"/>
+                <circle cx="640" cy="150" r="90"/>
+              </g>
+              <path d="M120 372c60-52 130-78 200-78s140 26 200 78z" fill="#0b1c31" opacity="0.66"/>
+              <g fill="none" stroke="#f5c542" stroke-width="12" stroke-linecap="round">
+                <path d="M250 330c22-46 62-72 110-72"/>
+                <path d="M470 316c-16-40-48-64-84-70"/>
+              </g>
+              <circle cx="360" cy="250" r="36" fill="#f3d3bc"/>
+              <path d="M324 246c0-28 16-44 36-44s36 16 36 44c-8-16-20-24-36-24s-28 8-36 24z" fill="#1c2f47"/>
+              <path d="M330 290c8 14 52 14 60 0l22 40c-28 16-76 16-104 0z" fill="#eaf1fa"/>
+              <rect x="352" y="318" width="16" height="44" rx="6" fill="#f5c542"/>
+              <g fill="#f5c542" opacity="0.9">
+                <circle cx="200" cy="120" r="7"/><circle cx="240" cy="96" r="4"/><circle cx="172" cy="164" r="5"/>
+              </g>
+              <text x="48" y="76" font-family="sans-serif" font-size="26" font-weight="800" fill="#ffffff">三角绞 · 细节拆解</text>
+              <text x="48" y="110" font-family="sans-serif" font-size="15" fill="#b7c9e0">第 07 期 · 女子地面技术精讲</text>
+              <g>
+                <rect x="48" y="386" width="120" height="34" rx="8" fill="#f5c542"/>
+                <text x="66" y="409" font-family="sans-serif" font-size="15" font-weight="800" fill="#182b45">18:42 高清</text>
+              </g>
+            </svg>
+          </div>
+          <div class="body">
+            <div class="tag-row">
+              <span class="tag">教程干货</span><span class="tag">地面控制</span><span class="tag">原创</span>
+            </div>
+            <h3>三角绞的四个发力节点：从搭把到锁死的完整路径</h3>
+            <p>很多柔术女性在三角绞时只依赖腿部力量，实际上髋部角度与对手肩线的对齐才是关键。本期由 gyfmotic 教练团出镜，逐帧拆解搭把、髋部转动、膝压与锁定四个节点，并给出三种常见失误的修正方案。</p>
+            <div class="meta-line">
+              <span>作者：林知夏</span><span>播放 18.6 万</span><span>2026-11-26</span>
+            </div>
+          </div>
+        </article>
+        <div class="focus-side">
+          <article class="mini-card">
+            <span class="idx">02</span>
+            <div>
+              <h3>一场 12 分钟的真实对练，看懂防守位的取舍</h3>
+              <p>不剪辑、不加解说，保留完整呼吸与失误，记录两位蓝带选手的对抗逻辑。</p>
+              <div class="meta-line"><span>顾南乔</span><span>播放 9.2 万</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">03</span>
+            <div>
+              <h3>女生第一次进道馆，要准备什么</h3>
+              <p>从道服尺码、护具选择到第一次上课的礼仪细节，一份可直接照做的清单。</p>
+              <div class="meta-line"><span>苏念白</span><span>播放 12.4 万</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">04</span>
+            <div>
+              <h3>巴西柔术与柔道的立技差异，一次讲透</h3>
+              <p>用三组对照镜头对比抓把距离、重心破坏与落地保护，适合跨项目学习者。</p>
+              <div class="meta-line"><span>沈照</span><span>播放 7.8 万</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">05</span>
+            <div>
+              <h3>柔术女生的力量训练：不增围度的三条原则</h3>
+              <p>结合赛场需求设计的上肢稳定训练，兼顾发力效率与身体线条。</p>
+              <div class="meta-line"><span>叶青禾</span><span>播放 6.1 万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3 热门视频流：单列图文列表（深色区） -->
+  <section class="sec sec-dark" id="videos" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">视频库</div>
+          <h2 id="videoTitle">世界柔术女gyfmotic 热门视频</h2>
+        </div>
+        <p>正版高清、完整时长、不插播广告。每一条都标注作者、数据与标签，方便按需检索。</p>
+      </div>
+      <div class="video-list" id="videoList">
+        <article class="v-item" data-keywords="三角绞 地面控制 教程">
+          <div class="v-num">01</div>
+          <div class="v-main">
+            <h3>三角绞的四个发力节点：从搭把到锁死的完整路径</h3>
+            <p>逐帧拆解髋部角度与肩线对齐，附三种常见失误修正。适合白带到蓝带选手反复观看。</p>
+            <div class="tag-row"><span class="tag">教程干货</span><span class="tag">地面控制</span><span class="tag">原创高清</span></div>
+            <div class="v-stat"><span>林知夏</span><span>播放 18.6 万</span><span>点赞 1.2 万</span><span>收藏 8600</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">1.2万</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+        <article class="v-item" data-keywords="对练 防守 实战">
+          <div class="v-num">02</div>
+          <div class="v-main">
+            <h3>12 分钟无剪辑对练：防守位上的每一次取舍</h3>
+            <p>保留完整呼吸与失误，观察蓝带选手如何在体力下降时调整防守节奏。</p>
+            <div class="tag-row"><span class="tag">实战记录</span><span class="tag">防守位</span><span class="tag">真实</span></div>
+            <div class="v-stat"><span>顾南乔</span><span>播放 9.2 万</span><span>点赞 7400</span><span>收藏 5100</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">7400</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+        <article class="v-item" data-keywords="新手 道馆 装备">
+          <div class="v-num">03</div>
+          <div class="v-main">
+            <h3>女生第一次进道馆，要准备什么</h3>
+            <p>道服尺码、护具选择、上课礼仪与训练后恢复，一份可直接照做的清单。</p>
+            <div class="tag-row"><span class="tag">新手入门</span><span class="tag">实用技巧</span><span class="tag">装备</span></div>
+            <div class="v-stat"><span>苏念白</span><span>播放 12.4 万</span><span>点赞 9800</span><span>收藏 7300</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">9800</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+        <article class="v-item" data-keywords="柔道 立技 对比">
+          <div class="v-num">04</div>
+          <div class="v-main">
+            <h3>巴西柔术与柔道的立技差异，一次讲透</h3>
+            <p>三组对照镜头对比抓把距离、重心破坏与落地保护，跨项目学习者友好。</p>
+            <div class="tag-row"><span class="tag">知识科普</span><span class="tag">立技</span><span class="tag">对照讲解</span></div>
+            <div class="v-stat"><span>沈照</span><span>播放 7.8 万</span><span>点赞 6200</span><span>收藏 4400</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">6200</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+        <article class="v-item" data-keywords="力量训练 体能 女性">
+          <div class="v-num">05</div>
+          <div class="v-main">
+            <h3>柔术女生的力量训练：不增围度的三条原则</h3>
+            <p>围绕赛场需求设计的肩胛稳定与核心抗旋训练，兼顾发力效率与身体线条。</p>
+            <div class="tag-row"><span class="tag">健康运动</span><span class="tag">体能</span><span class="tag">专业</span></div>
+            <div class="v-stat"><span>叶青禾</span><span>播放 6.1 万</span><span>点赞 5100</span><span>收藏 3900</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">5100</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+        <article class="v-item" data-keywords="创作幕后 拍摄 分镜">
+          <div class="v-num">06</div>
+          <div class="v-main">
+            <h3>一支柔术教学视频是怎么拍出来的</h3>
+            <p>从分镜设计、垫上机位到慢动作补拍，公开 gyfmotic 摄制组的完整工作流。</p>
+            <div class="tag-row"><span class="tag">创作幕后</span><span class="tag">拍摄</span><span class="tag">内容生态</span></div>
+            <div class="v-stat"><span>周聿</span><span>播放 4.9 万</span><span>点赞 4200</span><span>收藏 3100</span></div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn" data-like><span class="likeNum">4200</span> 点赞</button>
+            <button class="act-btn" data-fav>收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M4 专题企划 -->
+  <section class="sec" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">专题企划</div>
+          <h2 id="topicTitle">正在更新的柔术专题</h2>
+        </div>
+        <p>每个专题由品牌编辑部策划，联合多位创作者共同产出，持续更新，可长期跟练。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status updating">更新中 · 第 3 期</span>
+          <h3>女子地面控制 12 式</h3>
+          <p>从侧压到背控，围绕女性体型特点重新设计发力路径，配套慢动作与纠错对照。</p>
+          <ul>
+            <li>侧压位的四点支撑与体重分配</li>
+            <li>骑乘位的重心前移与手臂安全</li>
+            <li>背控搭扣的三种过渡方式</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status">已完结 · 5 期</span>
+          <h3>第一次上垫 · 新手七日计划</h3>
+          <p>为完全零基础的女生设计，每天 15 分钟，从呼吸、受身到第一次实战，循序渐进。</p>
+          <ul>
+            <li>受身与倒地保护的三种落法</li>
+            <li>道馆礼仪与训练节奏安排</li>
+            <li>首月常见肌肉酸痛的处理</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status updating">更新中 · 第 2 期</span>
+          <h3>她与柔术 · 创作者访谈</h3>
+          <p>走进不同城市、不同职业的柔术女性，聊训练之外的生活、选择与坚持。</p>
+          <ul>
+            <li>白天写代码，晚上上垫的三年</li>
+            <li>一位母亲重新开始的柔术之路</li>
+            <li>从抗拒贴身对抗到主动进攻</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵：双列简介 -->
+  <section class="sec sec-alt" id="authors" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">创作者矩阵</div>
+          <h2 id="authorTitle">世界柔术女gyfmotic 社区创作者</h2>
+        </div>
+        <p>签约与合作创作者 120 余位。点击「查看档案」可了解他们的训练背景与创作方向。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="author-body">
+            <h3>林知夏 <span class="role">签约导师</span></h3>
+            <div class="spec">擅长：地面控制 · 技术拆解</div>
+            <p>柔术黑带，前省级柔道队员。八年间在垫上摔打过上千小时，擅长把复杂锁技拆成可理解的小步骤，镜头前语速稳、示范准，是社区里被反复回看最多的技术型创作者。</p>
+            <div class="author-nums"><span>作品 <b>186</b></span><span>粉丝 <b>32.4 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="林知夏">查看档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a2" aria-hidden="true">顾</div>
+          <div class="author-body">
+            <h3>顾南乔 <span class="role">实战记录</span></h3>
+            <div class="spec">擅长：实战对练 · 赛事观察</div>
+            <p>紫带选手，专注于无剪辑实战记录的拍摄。她主张保留失误与呼吸声，让观众看到真实的体力消耗。她的视频常被新手当作心理预期建立的第一课，评论区里充满坦诚讨论。</p>
+            <div class="author-nums"><span>作品 <b>94</b></span><span>粉丝 <b>18.7 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="顾南乔">查看档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a3" aria-hidden="true">苏</div>
+          <div class="author-body">
+            <h3>苏念白 <span class="role">新手教练</span></h3>
+            <div class="spec">擅长：新手入门 · 装备测评</div>
+            <p>蓝带，同时是装备测评博主。她坚持先穿满三个月再出测评，从道服缩水率到护齿透气性都做实测。她的新手清单被多家道馆作为入馆推荐资料，口碑稳定。</p>
+            <div class="author-nums"><span>作品 <b>142</b></span><span>粉丝 <b>25.1 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="苏念白">查看档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a4" aria-hidden="true">沈</div>
+          <div class="author-body">
+            <h3>沈照 <span class="role">知识作者</span></h3>
+            <div class="spec">擅长：知识科普 · 项目对照</div>
+            <p>运动科学硕士，柔术蓝带。他擅长用解剖学视角解释动作代偿，把柔术、柔道与摔跤的技术逻辑放在同一张图里对照。视频节奏克制，信息密度高，适合愿意慢学的观众。</p>
+            <div class="author-nums"><span>作品 <b>78</b></span><span>粉丝 <b>14.3 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="沈照">查看档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a5" aria-hidden="true">叶</div>
+          <div class="author-body">
+            <h3>叶青禾 <span class="role">体能合作</span></h3>
+            <div class="spec">擅长：健康运动 · 体能训练</div>
+            <p>体能教练，长期为柔术女性设计非赛季训练方案。她反对照搬男性训练模板，主张从关节活动度与抗旋能力入手，让力量真正转化为垫上的控制力，课程复购率长期靠前。</p>
+            <div class="author-nums"><span>作品 <b>63</b></span><span>粉丝 <b>11.8 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="叶青禾">查看档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar" aria-hidden="true" style="background:linear-gradient(150deg,#3b7f8f,#123b45)">周</div>
+          <div class="author-body">
+            <h3>周聿 <span class="role">幕后主创</span></h3>
+            <div class="spec">擅长：创作幕后 · 影像方法</div>
+            <p>品牌摄制组导演，负责多档专题的视觉统筹。他把垫上机位、慢动作补拍与音效设计整理成公开的工作流，希望更多柔术创作者能把技术内容拍得清楚、干净、值得反复引用。</p>
+            <div class="author-nums"><span>作品 <b>51</b></span><span>粉丝 <b>8.6 万</b></span></div>
+            <button class="act-btn" style="border-color:#d6dfea;color:#3d4d63;margin-top:10px" data-author="周聿">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词解析（长篇） -->
+  <section class="sec" id="explain" aria-labelledby="explainTitle">
+    <div class="wrap">
+      <div class="explain">
+        <div class="kicker">深度解析</div>
+        <h2 id="explainTitle">为什么“世界柔术女gyfmotic”值得长期关注</h2>
+        <p>柔术不是一项靠天赋瞬间完成的运动。它更像一门需要反复试错的手艺：一个搭把位置差两厘米，锁技就可能完全失效；一次呼吸节奏乱掉，防守就会在三十秒内崩解。世界柔术女gyfmotic 从创立之初就想把这种真实的手艺感记录下来，而不是只呈现出结果漂亮的高光片段。</p>
+
+        <h3>一、从一项小众运动到一个内容品牌</h3>
+        <p>女性参与柔术的人数在过去几年里持续增长，但相关内容长期分散在个人账号与片段式短视频里，缺乏系统的技术分类与可靠的训练参照。世界柔术女gyfmotic 以企业化方式运营，建立了从选题、拍摄、技术审核到发布更新的完整流程。每条教学视频都由具备实战经验的教练参与校对，避免出现“看起来对、实际上会受伤”的错误示范。这种对品质的坚持，让品牌在柔术垂直领域逐步积累起口碑。</p>
+        <p>作为官方网站，这里承担的不只是内容展示，还包括创作者招募、赛事报名、器材测评档案与新手上垫指南等长期服务。我们希望用户第一次搜索柔术相关内容时，能找到一个结构清晰、信息可靠的入口，而不是在碎片里反复试错。</p>
+        <div class="pull">我们相信：真实比完美更有力量。一个失败的尝试被完整记录，往往比十次干净利落的剪辑更能帮助后来者。</div>
+
+        <h3>二、原创高清内容背后的制作标准</h3>
+        <p>柔术动作幅度小、贴身接触多，拍摄难度远高于一般运动内容。gyfmotic 摄制组采用至少三个机位：主视角负责完整动作，侧位负责角度关系，特写位负责手部与脚步细节。慢动作补拍会在训练结束后单独进行，确保观众能看清膝压、髋转与搭扣的每一处变化。所有素材以高清标准交付，保证在手机与投屏设备上都能看清细节。</p>
+        <p>在剪辑上，品牌坚持“信息优先”：不为了节奏感删掉关键的准备动作，不用夸张音效掩盖技术要点。每期视频结尾会附一段 30 秒的要点回顾，方便训练者在上垫前快速复习。这种略显克制的做法，反而让内容获得了更长的生命周期与更高的完播率。</p>
+
+        <h3>三、社区与创作者生态如何持续运转</h3>
+        <p>品牌的内容生态由三部分共同构成：签约导师负责系统课程，合作创作者提供多元视角，普通用户则通过投稿与评论持续贡献真实经验。投稿入口长期开放，通过初审的内容会进入编辑流程，由团队协助补拍与校对，最终以正版高清形式发布，作者保留署名与收益分成。</p>
+        <p>社区的氛围被刻意保护：评论区鼓励具体讨论，例如指出某个动作在自己体型上的不适配，而不是简单的称赞或否定。这种用户至上的运营方式，让新手敢于提问，也让有经验的训练者愿意分享细节。世界柔术女gyfmotic 并不追求短期的流量峰值，而是希望成为一个可以陪伴训练者三五年、甚至更久的品牌。</p>
+        <p>截至 2026 年 12 月，平台已累计发布 1260 余条原创视频，合作道馆与器材伙伴覆盖多个城市。我们仍在持续招募具备教学能力的女性创作者，也在筹备面向新人的线下体验活动。如果你也在垫上流过汗，欢迎把那段真实的记录交给我们。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M14 数据榜单 + M8 用户评价 -->
+  <section class="sec sec-alt" id="comments" aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">口碑与榜单</div>
+          <h2 id="commentTitle">社区热度榜与用户真实评价</h2>
+        </div>
+        <p>榜单每周更新，评价来自实际观看与训练反馈，保留原话与不同维度。</p>
+      </div>
+
+      <div class="rank-grid" style="margin-bottom:34px">
+        <div class="rank-card">
+          <h3>本周热度榜 <span class="badge">TOP</span></h3>
+          <ol>
+            <li><span class="rk-name">三角绞的四个发力节点</span><span class="rk-val">18.6 万</span></li>
+            <li><span class="rk-name">第一次进道馆要准备什么</span><span class="rk-val">12.4 万</span></li>
+            <li><span class="rk-name">12 分钟无剪辑对练</span><span class="rk-val">9.2 万</span></li>
+            <li><span class="rk-name">柔术与柔道立技差异</span><span class="rk-val">7.8 万</span></li>
+            <li><span class="rk-name">不增围度的力量训练</span><span class="rk-val">6.1 万</span></li>
+          </ol>
+        </div>
+        <div class="rank-card">
+          <h3>新人创作者榜</h3>
+          <ol>
+            <li><span class="rk-name">阿棠 · 白带日记</span><span class="rk-val">涨粉 1.8 万</span></li>
+            <li><span class="rk-name">小满 · 垫上三年</span><span class="rk-val">涨粉 1.4 万</span></li>
+            <li><span class="rk-name">程一 · 城市道馆地图</span><span class="rk-val">涨粉 1.1 万</span></li>
+            <li><span class="rk-name">洛洛 · 柔术与生活</span><span class="rk-val">涨粉 9200</span></li>
+            <li><span class="rk-name">林晚 · 慢动作拆解</span><span class="rk-val">涨粉 7600</span></li>
+          </ol>
+        </div>
+        <div class="rank-card">
+          <h3>口碑好评榜</h3>
+          <ol>
+            <li><span class="rk-name">新手七日计划</span><span class="rk-val">4.9 / 5</span></li>
+            <li><span class="rk-name">女子地面控制 12 式</span><span class="rk-val">4.8 / 5</span></li>
+            <li><span class="rk-name">她与柔术访谈</span><span class="rk-val">4.8 / 5</span></li>
+            <li><span class="rk-name">装备实测档案</span><span class="rk-val">4.7 / 5</span></li>
+            <li><span class="rk-name">创作幕后工作流</span><span class="rk-val">4.7 / 5</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="comment-grid">
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava">白</span><b>白带第 47 天</b><span>2026-11-28</span></div>
+          <p>三角绞那期我反复看了四遍，之前一直锁不死，原来是我的髋没有转到位。第二天上课试了一次，教练说角度对了。这种把细节讲清楚的内容真的少见。</p>
+          <div class="score">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava c2">橙</span><b>橙子不加冰</b><span>2026-11-25</span></div>
+          <p>新手清单太实用了。道服尺码建议很中肯，我按表买了没有缩水踩雷。唯一小建议是能不能加一节关于洗护的，垫上训练出汗多，道服味道真的难处理。</p>
+          <div class="score">★★★★☆</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava c3">南</span><b>南方有嘉木</b><span>2026-11-22</span></div>
+          <p>无剪辑对练是我最喜欢的一个系列。看得到喘气、看得到迟疑，才像真的训练。很多内容只给你看成功的那一下，反而让人误判难度。</p>
+          <div class="score">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava c4">沈</span><b>沈家小满</b><span>2026-11-19</span></div>
+          <p>立技差异那期信息密度很高，我把关键帧截图存下来了。希望以后能出一期讲受身保护的，我摔的时候还是会本能伸手撑地。</p>
+          <div class="score">★★★★☆</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava c5">一</span><b>一号垫的猫</b><span>2026-11-16</span></div>
+          <p>平台清晰度确实好，慢动作不糊，这点很难得。就是更新频率能再快一点就好了，每周两更等得有点久。</p>
+          <div class="score">★★★★☆</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head"><span class="cmt-ava c6">阿</span><b>阿棠不练腿</b><span>2026-11-12</span></div>
+          <p>通过投稿入口投了自己的第一条视频，编辑很耐心地帮我改了解说节奏，还补拍了特写。第一次感觉自己的训练被认真对待。</p>
+          <div class="score">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：企业动态 + 合作品牌 -->
+  <section class="sec" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">企业动态</div>
+          <h2 id="newsTitle">官方发布与品牌更新</h2>
+        </div>
+        <p>关于内容更新、赛事报名与合作计划的最新消息，均以本页为准。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-date">2026-11-30</div>
+            <div>
+              <h3>《女子地面控制 12 式》第 3 期上线</h3>
+              <p>新增背控搭扣的三种过渡方式，配套慢动作对照与纠错清单，已同步至视频库。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">2026-11-26</div>
+            <div>
+              <h3>2027 世界柔术女gyfmotic 城市挑战赛报名开启</h3>
+              <p>面向蓝带及以下女性选手，设新人组与公开组，报名通道开放至 12 月 20 日。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">2026-11-20</div>
+            <div>
+              <h3>创作者激励计划第 4 期上线</h3>
+              <p>投稿通过初审即可获得拍摄支持与流量扶持，优秀作品纳入官方精品内容推荐。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">2026-11-14</div>
+            <div>
+              <h3>器材实测档案新增 6 个品牌</h3>
+              <p>涵盖道服、护齿与缠手带，全部经过三个月以上实际训练测试后发布。</p>
+            </div>
+          </article>
+        </div>
+        <div class="partner-box">
+          <h3>合作品牌与道馆伙伴</h3>
+          <p>感谢以下伙伴在内容共创与线下活动中的长期支持，共同推动柔术内容生态成长。</p>
+          <div class="partner-grid">
+            <div class="partner"><i>垫</i>北辰道馆</div>
+            <div class="partner"><i>武</i>武野装备</div>
+            <div class="partner"><i>南</i>南岭柔术社</div>
+            <div class="partner"><i>光</i>光合训练空间</div>
+            <div class="partner"><i>青</i>青禾体能</div>
+            <div class="partner"><i>恒</i>恒垫护具</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M12 FAQ -->
+  <section class="sec sec-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div>
+          <div class="kicker" style="justify-content:center">帮助中心</div>
+          <h2 id="faqTitle">关于世界柔术女gyfmotic 的常见问题</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>完全没有基础，可以跟着网站内容练吗？</summary>
+          <p>可以。建议从「第一次上垫 · 新手七日计划」开始，先掌握受身与呼吸，再进入地面技术。需要提醒的是，柔术包含大量贴身对抗，前几节课最好在有教练的场地进行，视频更适合作为课前预习与课后复习。</p>
+        </details>
+        <details class="faq">
+          <summary>网站上的视频是原创正版吗？可以转载吗？</summary>
+          <p>所有视频均为品牌原创或已获作者授权，标注作者与出处。个人学习可自由观看，商业转载或二次剪辑需通过联系表单申请授权，我们会在三个工作日内回复。</p>
+        </details>
+        <details class="faq">
+          <summary>如何成为平台创作者并投稿？</summary>
+          <p>点击导航栏「投稿入口」填写表单，说明你的训练年限、擅长方向与拍摄条件。通过初审后，编辑会联系你确认选题，并提供拍摄规范与技术支持。</p>
+        </details>
+        <details class="faq">
+          <summary>城市挑战赛的报名条件是什么？</summary>
+          <p>2027 城市挑战赛面向蓝带及以下女性选手，需提供有效道馆在读证明。新人组不要求比赛经验，公开组需有至少一次内部对抗记录。报名截止 12 月 20 日。</p>
+        </details>
+        <details class="faq">
+          <summary>视频播放不了或清晰度异常怎么办？</summary>
+          <p>建议先刷新页面并检查网络，部分移动端浏览器需要手动切换清晰度。如仍无法播放，请通过页脚联系邮箱反馈，附上设备型号与视频标题。</p>
+        </details>
+        <details class="faq">
+          <summary>是否有线下体验活动？</summary>
+          <p>品牌会与合作道馆不定期举办新人体验课，通常在周末上午，人数控制在 16 人以内。活动信息会提前一周在公告条与企业动态中发布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- M13 投稿入口 band -->
+  <section class="sec" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2 id="submitTitle">把你的垫上记录，交给更多人看见</h2>
+          <p>世界柔术女gyfmotic 官方投稿通道长期开放。无论是一次训练复盘、一段真实对练，还是一份器材实测，只要足够真实，就值得被认真记录。通过初审即可获得拍摄指导与官方推荐。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-brand" data-open="submit">立即投稿</button>
+          <button class="btn btn-ghost" style="background:transparent;color:#eaf1fa;border-color:rgba(255,255,255,.34)" data-open="feedback">反馈与举报</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- S8 页脚 -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>世界柔术女gyfmotic</b>
+        <p>专注女性柔术运动的原创高清视频品牌，深耕柔术垂直领域，以专业影像与真实记录构建值得信赖的内容生态。本站为品牌官方网站，持续运营中。</p>
+        <p class="mini" style="color:#6f8199">合作与授权联系：brand@gyfmotic-official.example</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#explain">柔术解析</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于品牌</h4>
+        <a href="#news">企业动态</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#top">返回首页</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与共创</h4>
+        <a href="#" data-open="submit">投稿入口</a>
+        <a href="#" data-open="feedback">反馈与举报</a>
+        <a href="#videos">赛事报名</a>
+        <a href="#topics">创作者招募</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 世界柔术女gyfmotic 官方网站 · 版权所有 · 原创内容未经授权禁止转载</span>
+      <span>持续运营中 · 品牌备案号 GYFM-2026-1108 · 内容生态合作伙伴 6 家</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 回顶 -->
+<button class="back-top" id="backTop" aria-label="回到顶部">
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- 通用弹窗：投稿 / 反馈 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" id="modalX" aria-label="关闭弹窗">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- 搜索筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var videoItems = Array.prototype.slice.call(document.querySelectorAll('#videoList .v-item'));
+  var searchIndex = videoItems.map(function(item){
+    return {
+      el: item,
+      title: item.querySelector('h3').textContent,
+      keys: (item.getAttribute('data-keywords') || '') + ' ' + item.textContent
+    };
+  });
+
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchFeedback.classList.remove('open');
+      searchFeedback.innerHTML = '';
+      videoItems.forEach(function(v){ v.style.display = ''; });
+      return;
+    }
+    var hits = searchIndex.filter(function(it){ return it.keys.indexOf(q) !== -1 || it.title.indexOf(q) !== -1; });
+    videoItems.forEach(function(v){ v.style.display = 'none'; });
+    hits.forEach(function(it){ it.el.style.display = ''; });
+
+    var html = '<strong>找到 ' + hits.length + ' 条与「' + q + '」相关的视频</strong>';
+    if(hits.length){
+      hits.slice(0,4).forEach(function(it){
+        html += '<a href="#videos" data-jump="' + encodeURIComponent(it.title) + '">' + it.title + '</a>';
+      });
+    }else{
+      html += '<div class="empty">暂无匹配结果，试试「三角绞」「新手」「对练」等关键词。</div>';
+    }
+    searchFeedback.innerHTML = html;
+    searchFeedback.classList.add('open');
+    if(hits.length){ toast('已为你筛选出 ' + hits.length + 条相关视频'); }
+    else{ toast('没有找到相关内容，换个关键词试试'); }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){ runSearch(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchFeedback.addEventListener('click', function(e){
+    var a = e.target.closest('a');
+    if(a){ searchFeedback.classList.remove('open'); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')){ searchFeedback.classList.remove('open'); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.likeNum');
+      var on = likeBtn.classList.toggle('on');
+      var raw = numEl.getAttribute('data-base');
+      if(raw === null){
+        raw = numEl.textContent.replace(/[^\d.]/g,'');
+        numEl.setAttribute('data-base', raw);
+      }
+      var base = parseFloat(raw) || 0;
+      var next = on ? base + 0.1 : base;
+      var unit = numEl.textContent.indexOf('万') !== -1 ? '万' : '';
+      numEl.textContent = (unit ? next.toFixed(1) : Math.round(next)) + unit;
+      toast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.textContent = favOn ? '已收藏' : '收藏';
+      toast(favOn ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalX = document.getElementById('modalX');
+
+  var modalTemplates = {
+    submit: function(){
+      return '' +
+        '<h3 id="modalTitle">创作者投稿入口</h3>' +
+        '<p class="msub">填写基本信息，编辑会在一周内与你联系。请确保内容为原创并拥有完整版权。</p>' +
+        '<label for="fName">昵称 / 署名</label>' +
+        '<input id="fName" type="text" placeholder="例如：林知夏">' +
+        '<label for="fTopic">投稿方向</label>' +
+        '<select id="fTopic"><option>技术教学</option><option>实战记录</option><option>装备测评</option><option>人物访谈</option><option>创作幕后</option></select>' +
+        '<label for="fLink">作品链接或简述</label>' +
+        '<textarea id="fLink" placeholder="简单描述视频内容与训练背景"></textarea>' +
+        '<label for="fMail">联系邮箱</label>' +
+        '<input id="fMail" type="email" placeholder="用于接收审核结果">' +
+        '<div class="mfoot">' +
+          '<button class="btn btn-ghost" data-close>取消</button>' +
+          '<button class="btn btn-primary" id="submitConfirm">提交投稿</button>' +
+        '</div>';
+    },
+    feedback: function(){
+      return '' +
+        '<h3 id="modalTitle">反馈与举报</h3>' +
+        '<p class="msub">如果你发现内容错误、版权问题或不当评论，请在这里告诉我们。</p>' +
+        '<label for="fType">反馈类型</label>' +
+        '<select id="fType"><option>内容错误</option><option>版权问题</option><option>不当评论</option><option>功能建议</option><option>其他</option></select>' +
+        '<label for="fDesc">详细说明</label>' +
+        '<textarea id="fDesc" placeholder="请描述具体位置与问题"></textarea>' +
+        '<label for="fContact">联系方式（选填）</label>' +
+        '<input id="fContact" type="text" placeholder="邮箱或手机号">' +
+        '<div class="mfoot">' +
+          '<button class="btn btn-ghost" data-close>取消</button>' +
+          '<button class="btn btn-primary" id="fbConfirm">提交反馈</button>' +
+        '</div>';
+    }
+  };
+
+  function openModal(type){
+    if(type === 'author'){ return; }
+    var tpl = modalTemplates[type];
+    if(!tpl){ return; }
+    modalBody.innerHTML = tpl();
+    modalMask.classList.add('open');
+    var first = modalBody.querySelector('input,textarea,select');
+    if(first){ setTimeout(function(){ first.focus(); }, 60); }
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    modalBody.innerHTML = '';
+  }
+  document.addEventListener('click', function(e){
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){
+      e.preventDefault();
+      openModal(openBtn.getAttribute('data-open'));
+      return;
+    }
+    if(e.target.closest('[data-close]')){ closeModal(); return; }
+    if(e.target.closest('[data-author]')){
+      var name = e.target.closest('[data-author]').getAttribute('data-author');
+      showAuthor(name);
+      return;
+    }
+    if(e.target.id === 'submitConfirm'){
+      var n = document.getElementById('fName');
+      if(!n || !n.value.trim()){ toast('请先填写昵称 / 署名'); return; }
+      closeModal();
+      toast('投稿已提交，编辑将在一周内联系你');
+      return;
+    }
+    if(e.target.id === 'fbConfirm'){
+      closeModal();
+      toast('反馈已收到，感谢你帮助社区变得更好');
+      return;
+    }
+  });
+  modalX.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* ---------- 作者档案弹窗 ---------- */
+  var authorData = {
+    '林知夏': {avatar:'林', cls:'', spec:'地面控制 · 技术拆解', text:'柔术黑带，前省级柔道队员。八年间在垫上摔打过上千小时，擅长把复杂锁技拆成可理解的小步骤。她认为教学视频最重要的不是好看，而是让观众看完能准确复现。目前负责《女子地面控制 12 式》系列的技术审定。'},
+    '顾南乔': {avatar:'顾', cls:'a2', spec:'实战对练 · 赛事观察', text:'紫带选手，专注无剪辑实战记录。她坚持保留呼吸声与失误片段，希望观众建立真实的体力预期。她的对练系列被许多道馆用作新人心理建设材料。'},
+    '苏念白': {avatar:'苏', cls:'a3', spec:'新手入门 · 装备测评', text:'蓝带，装备测评博主。她坚持先穿满三个月再出测评，从道服缩水率到护齿透气性都做实测。新手清单被多家道馆采用，口碑稳定。'},
+    '沈照': {avatar:'沈', cls:'a4', spec:'知识科普 · 项目对照', text:'运动科学硕士，柔术蓝带。擅长用解剖学视角解释动作代偿，把柔术、柔道与摔跤的技术逻辑放在同一张图里对照，信息密度高，适合愿意慢学的观众。'},
+    '叶青禾': {avatar:'叶', cls:'a5', spec:'健康运动 · 体能训练', text:'体能教练，长期为柔术女性设计非赛季训练方案。主张从关节活动度与抗旋能力入手，让力量真正转化为垫上的控制力，课程复购率长期靠前。'},
+    '周聿': {avatar:'周', cls:'', spec:'创作幕后 · 影像方法', text:'品牌摄制组导演，负责多档专题的视觉统筹。他把垫上机位、慢动作补拍与音效设计整理成公开工作流，希望更多柔术创作者能把技术内容拍得清楚、干净。'}
+  };
+  function showAuthor(name){
+    var d = authorData[name];
+    if(!d){ return; }
+    modalBody.innerHTML = '' +
+      '<div class="author-modal">' +
+        '<div class="am-head">' +
+          '<div class="avatar ' + d.cls + '">' + d.avatar + '</div>' +
+          '<div><h3 id="modalTitle" style="margin:0">' + name + '</h3><div class="mini">' + d.spec + '</div></div>' +
+        '</div>' +
+        '<p>' + d.text + '</p>' +
+        '<p class="mini">档案信息由创作者本人提供，并经品牌编辑部核实。作品与数据以视频库实时展示为准。</p>' +
+        '<div class="mfoot"><button class="btn btn-ghost" data-close>关闭</button></div>' +
+      '</div>';
+    modalMask.classList.add('open');
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function countUp(){
+    if(counted){ return; }
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseFloat(el.getAttribute('data-count'));
+      var suffix = el.getAttribute('data-suffix') || '';
+      var isFloat = target % 1 !== 0;
+      var start = performance.now();
+      var dur = 1100;
+      function step(now){
+        var p = Math.min((now - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var val = target * eased;
+        el.textContent = (isFloat ? val.toFixed(1) : Math.round(val).toLocaleString()) + (p === 1 ? suffix : '');
+        if(p < 1){ requestAnimationFrame(step); }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ countUp(); io.disconnect(); } });
+    }, { threshold: 0.4 });
+    var heroStat = document.querySelector('.hero-stat');
+    if(heroStat){ io.observe(heroStat); }
+  }else{
+    countUp();
+  }
+
+})();
+</script>
+</body>
+              </html>
